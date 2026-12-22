@@ -6,3 +6,5 @@ imbalanced-learn
 matplotlib
 seaborn
 streamlit
+pytest>=8.0.0
+pytest-benchmark>=4.0.0
